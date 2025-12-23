@@ -1,0 +1,9 @@
+#tech-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Place it behind all other content */
+    background-color: var(--bg-color); /* Ensure it has the theme background color */
+}
