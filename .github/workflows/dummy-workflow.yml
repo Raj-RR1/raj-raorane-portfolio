@@ -1,0 +1,13 @@
+name: 'Dummy Workflow'
+
+on:
+  pull_request:
+    types:
+      - 'opened'
+
+jobs:
+  dummy_job:
+    runs-on: 'ubuntu-latest'
+    steps:
+      - name: 'Print a message'
+        run: echo "Dummy workflow was triggered!"
