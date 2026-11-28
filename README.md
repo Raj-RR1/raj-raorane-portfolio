@@ -1,7 +1,16 @@
-# Raj Raorane's Portfolio
+# Raj Raorane Portfolio
 
-This repository contains the source code for my personal portfolio website.
+Portfolio of Raj Raorane: AI products, developer workshops, open tutorials and hackathon mentorship. Built with React and Vite; all content lives in `src/content.js`.
 
-## About Me
+## Local development
 
-I am a software engineer with a passion for AI, blockchain, and full-stack development. I have experience with Rust, TypeScript, and the Polkadot ecosystem. I am also a mentor and technical educator in the developer community.
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
